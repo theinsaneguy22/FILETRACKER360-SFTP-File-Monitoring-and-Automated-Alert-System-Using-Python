@@ -95,6 +95,6 @@ This allows multiple business files to be monitored automatically from a single 
 - Standardized daily file monitoring
 
 # Author
-Bhushan Sachin Bhurke
-Role: Information Technology Executive
-Project: FILETRACKER360 - Python-Based SFTP File Monitoring & Automated Alert System
+- Bhushan Sachin Bhurke
+- Role: Information Technology Executive
+- Project: FILETRACKER360 - Python-Based SFTP File Monitoring & Automated Alert System
